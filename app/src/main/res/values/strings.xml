@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyViewModel</string>
+    <string name="width">Lebar</string>
+    <string name="result">0</string>
+    <string name="calculate">Hitung</string>
+    <string name="height">Tinggi</string>
+    <string name="length">Panjang</string>
+    <string name="radius">r (Jari-jari)</string>
+</resources>
